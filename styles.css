@@ -1,0 +1,38 @@
+ .flex-container {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(255, 255, 255);
+}
+
+  .flex-container > div {
+  background-color: rgba(2, 127, 165, 0.705);
+  width: 100px;
+  margin: 10px;
+  text-align: center;
+  line-height: 75px;
+  font-size: 30px;}
+
+        ul.menu{
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+        }
+        ul.menu li{
+            margin: 10px;
+        }
+        ul.menu li:not(:first-child)
+        
+
+        img{
+            display: block; 
+            margin: 0 auto;
+        }
+        body {
+            background-color: rgb(255, 255, 255);
+            border: 15px solid rgba(2, 127, 165, 0.705);
+            margin: 0px;
+            padding: 0px;
+
+        }
+        h1 {color :rgb(0, 0, 0);}
+    
